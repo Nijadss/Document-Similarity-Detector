@@ -1,0 +1,2 @@
+Sorting algorithms such as merge sort and quick sort help arrange data efficiently.
+Hash tables provide fast access to stored values.

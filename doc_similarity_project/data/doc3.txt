@@ -1,0 +1,2 @@
+Python is a popular language for software development.
+Many students use Python to build applications and automate tasks.

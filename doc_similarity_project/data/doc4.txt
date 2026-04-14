@@ -1,0 +1,2 @@
+Machine learning models are trained on data.
+These models can classify text, predict values, and detect patterns.

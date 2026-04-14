@@ -1,0 +1,2 @@
+Data structures and algorithms are essential in computer science.
+Students study sorting, hashing, queues, and trees.
